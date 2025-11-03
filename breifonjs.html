@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Brief on Javascript</title>
+    </head>
+    <body>
+        <h1>HTML Javascript types</h1>
+        <script>
+            var a = 8;
+            var b = 10;
+            var c = 10;
+            var d = null;
+            var e ; 
+            document.write("a and b are equal : " + (a==b));
+            document.write("<br>");
+            document.write("b and c are equal : " + (b==c));
+            document.write("<br>");
+            document.write("The value for d is : " + d);
+            document.write("<br>");
+            document.write("The value for e is : " + e);
+            document.write("<br>");
+            function abc() {
+                var time = new Date().getHours();
+                if (time<10) {
+                    e = "good morning";
+                }
+                else if (time<20){
+                    e = "good day";
+                }
+                else{
+                    e = "good evening";
+                }
+                document.write("The current hour is : " + time + ". " + e);
+            }
+            abc()
+        </script>
+    </body>
+</html>
